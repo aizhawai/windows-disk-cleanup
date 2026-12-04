@@ -1,0 +1,13 @@
+# reports and local run artifacts
+reports/
+*.log
+*.tmp
+
+# local scratch
+gui-run.txt
+last-run.log
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
