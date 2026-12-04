@@ -6,6 +6,8 @@
 
 > 核心原则：**先测量，再分级，只删白名单**。凡是删了需要重新下载、重装、或者根本找不回来的东西，这个工具一律不自动删。
 
+**[↓ 下载最新版 zip](https://github.com/aizhawai/windows-disk-cleanup/releases/latest)** —— 解压即用，无需安装、无需联网。
+
 ---
 
 ## 你可能在搜这些
@@ -53,7 +55,7 @@
 
 ### 方式一：图形界面（推荐）
 
-1. 下载并解压本仓库到任意目录（**不要**放在 C 盘根目录）
+1. 从 [Releases](https://github.com/aizhawai/windows-disk-cleanup/releases/latest) 下载 `windows-disk-cleanup-v1.0.0.zip`，解压到任意目录（**不要**放在 C 盘根目录）
 2. 双击 **`3-勾选清理.bat`**
 3. 等统计完成（首次 1~2 分钟，`组件存储` 那项要遍历十几万个文件，界面会显示进度）
 4. 勾选想清理的项目 → 点「开始清理（仅 L1）」→ 确认
